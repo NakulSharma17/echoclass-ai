@@ -13,4 +13,4 @@ A classroom assistant that converts speech to live captions and lets students an
 npm install
 npm run dev
 ```
-Open http://localhost:3000 (camera and mic need localhost or HTTPS).
+
